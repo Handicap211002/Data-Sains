@@ -1,0 +1,3 @@
+Akurasi SVM              : 0.9000
+Akurasi Backpropagation : 0.9000
+Akurasi LSTM             : 0.9000
